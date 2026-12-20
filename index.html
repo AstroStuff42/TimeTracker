@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <title>Time (Mastery?) Tracker</title>
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+    <main>
+  <div id="card-container"></div>
+  <button id="add-card-btn" class="btn">Add card</button>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <h2>New topic</h2>
+      <label>
+        Title
+        <input type="text" id="input-title" placeholder="e.g. Linux from scratch">
+      </label>
+      <label>
+        Target hours
+        <input type="number" id="input-hours" min="1" value="50">
+      </label>
+      <div class="modal-buttons">
+        <button id="modal-cancel-btn" class="btn">Cancel</button>
+        <button id="modal-save-btn" class="btn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hours-modal-overlay" class="modal-overlay hidden">
+  <div class="modal">
+    <h2>Edit hours</h2>
+    <label>
+      Hours to add (use negative to subtract)
+      <input type="number" id="input-hours-delta" value="1">
+    </label>
+    <div class="modal-buttons">
+      <button id="hours-modal-cancel-btn" class="btn">Cancel</button>
+      <button id="hours-modal-save-btn" class="btn">Apply</button>
+    </div>
+  </div>
+</div>
+
+<div id="options-modal-overlay" class="modal-overlay hidden">
+  <div class="modal">
+    <h2>Card options</h2>
+    <label>
+      Title
+      <input type="text" id="input-new-title">
+    </label>
+    <label>
+      New target hours
+      <input type="number" id="input-new-target" min="1">
+    </label>
+    <div class="modal-buttons">
+      <button id="save-target-btn" class="btn">Save</button>
+      <button id="delete-card-btn" class="btn">Delete card</button>
+    </div>
+    <button id="options-cancel-btn" class="btn">Cancel</button>
+  </div>
+</div>
+</main>
+    <script src="script.js"></script>
+  </body>
+</html>
