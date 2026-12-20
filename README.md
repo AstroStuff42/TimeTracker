@@ -7,5 +7,7 @@ Usage looks like this:
 ![](/images/screenshot3.png)
 
 This was my first project after learning base Javascript, coded without help of any AI in one evening.
+
 Also I stole css from freecodecamp.
-And the code is "a bit messy", ikr
+
+And the code is "a bit messy", ikr xd
